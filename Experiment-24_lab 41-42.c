@@ -1,18 +1,17 @@
 #include <stdio.h>
 
-int externalValue = 500;  // definition with external linkage
+int externalValue = 500;  
 
 void showStatic(void) {
-    static int calls = 0; // retains its value between calls
+    static int calls = 0; 
     calls++;
     printf("static calls = %d\n", calls);
 }
 
 int main(void) {
-    auto int automaticValue = 10; // auto is the default local storage class
-    register int fastValue = 20;  // compiler may keep this in a register
-    extern int externalValue;     // refers to the global definition
-
+    auto int automaticValue = 10; 
+    register int fastValue = 20;  
+    extern int externalValue;     
     printf("auto value = %d\n", automaticValue);
     printf("register value = %d\n", fastValue);
     printf("extern value = %d\n", externalValue);
