@@ -1,10 +1,10 @@
 #include <stdio.h>
 
-const float GST_RATE = 0.18f;  // file-scope constant
-int globalCount = 100;         // global variable
+const float GST_RATE = 0.18f;  
+int globalCount = 100;         
 
 int main(void) {
-    int age = 18;              // local variable
+    int age = 18;              
     float price = 250.0f;
 
     printf("Age = %d\n", age);
@@ -13,7 +13,7 @@ int main(void) {
     printf("Global count = %d\n", globalCount);
 
     {
-        int blockValue = 50;   // visible only inside this block
+        int blockValue = 50;   
         printf("Block value = %d\n", blockValue);
     }
 
